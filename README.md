@@ -24,13 +24,13 @@ py -3.12 -m venv .venv
 
 ## Связь локального Git с GitHub
 
-Команды ниже показывают, как инициализировать репозиторий и отправить его в заранее созданный пустой репозиторий на GitHub. Подставьте имя владельца вместо `OWNER`.
+Команды ниже показывают, как была настроена связь с репозиторием [redosarbuzer/fastapi-control-work](https://github.com/redosarbuzer/fastapi-control-work).
 
 ```powershell
 git init -b main
 git add .
 git commit -m "Add FastAPI server and CI"
-git remote add origin https://github.com/OWNER/fastapi-control-work.git
+git remote add origin https://github.com/redosarbuzer/fastapi-control-work.git
 git push -u origin main
 ```
 
@@ -38,6 +38,6 @@ git push -u origin main
 
 ## GitHub Actions
 
-[FastAPI CI](.github/workflows/ci.yml) запускается при отправке изменений в `main` и для pull request в эту ветку. GitHub запускает задачу на Ubuntu, устанавливает Python 3.12 и зависимости, затем выполняет `python -m pytest -q`. Результат доступен на вкладке **Actions**. Для ручного запуска выберите **FastAPI CI** и нажмите **Run workflow**.
+[FastAPI CI](.github/workflows/ci.yml) запускается при отправке изменений в `main` и для pull request в эту ветку. GitHub запускает задачу на Ubuntu, устанавливает Python 3.12 и зависимости, затем выполняет `python -m pytest -q`. Результат доступен на вкладке [Actions](https://github.com/redosarbuzer/fastapi-control-work/actions). Для ручного запуска выберите **FastAPI CI** и нажмите **Run workflow**.
 
 [Руководство GitHub по тестированию Python](https://docs.github.com/en/actions/tutorials/build-and-test-code/python)
